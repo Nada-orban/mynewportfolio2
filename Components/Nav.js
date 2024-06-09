@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import PropTypes from 'prop-types';
-import { AppBar, Avatar, Container,Slide } from '@mui/material';
+import { AppBar, Avatar, Container, Slide } from '@mui/material';
 import Box from '@mui/material/Box';
 import CssBaseline from '@mui/material/CssBaseline';
 import Divider from '@mui/material/Divider';
@@ -43,24 +43,24 @@ function HideOnScroll(props) {
     // will default to window.
     // This is only being set here because the demo is in an iframe.
     const trigger = useScrollTrigger({
-      target: window ? window() : undefined,
+        target: window ? window() : undefined,
     });
-  
+
     return (
-      <Slide appear={false} direction="down" in={!trigger}>
-        {children}
-      </Slide>
+        <Slide appear={false} direction="down" in={!trigger}>
+            {children}
+        </Slide>
     );
-  }
-  
-  HideOnScroll.propTypes = {
+}
+
+HideOnScroll.propTypes = {
     children: PropTypes.element.isRequired,
     /**
      * Injected by the documentation to work in an iframe.
      * You won't need it on your project.
      */
     window: PropTypes.func,
-  };
+};
 const NavLinks = styled(Link)`
   color: white;
   &.active {
@@ -104,54 +104,54 @@ function Nav(props) {
     return (
         <>
             <Box sx={{ display: { xs: "none", sm: "none", md: "block" } }}>
-                
-      <HideOnScroll {...props}>
 
-                <AppBar
-                    variant="permanent"
-                    position="fixed"
-                    sx={{
-                        display: "flex", backgroundColor: "#D7CFE2 ",
-                    }}
-                    className={navbar ? Styles.Appbaractive : Styles.Appbar}
-                    data-aos="fade-down"
+                <HideOnScroll {...props}>
 
-                >
-                    <Container maxWidth="xlg">
-                        <Toolbar >
-                            <Box display='flex' flexGrow={1} alignItems="center" justifyContent="space-between" sx={{ px: { sm: "10px", md: "20px" } }}>
+                    <AppBar
+                        variant="permanent"
+                        position="fixed"
+                        sx={{
+                            display: "flex", backgroundColor: "#D7CFE2 ",
+                        }}
+                        className={navbar ? Styles.Appbaractive : Styles.Appbar}
+                        data-aos="fade-down"
 
-                                <Typography  noWrap sx={{ flexGrow: 1, color: "text.primary", fontWeight: "bolder",fontSize:"30px",display:"none" }} >
-                                    Nada
-                                </Typography>
-                                {/* <Box onClick={handleDrawerToggle} sx={{ display: { md: "none", sm: "flex" },justifyContent:"end", cursor: "pointer", position: "relative" }} className={hoverbutton ? Styles.hoverbuttonactive : Styles.hoverbutton}>
+                    >
+                        <Container maxWidth="xlg">
+                            <Toolbar >
+                                <Box display='flex' flexGrow={1} alignItems="center" justifyContent="space-between" sx={{ px: { sm: "10px", md: "20px" } }}>
+
+                                    <Typography noWrap sx={{ flexGrow: 1, color: "text.primary", fontWeight: "bolder", fontSize: "30px", display: "none" }} >
+                                        Nada
+                                    </Typography>
+                                    {/* <Box onClick={handleDrawerToggle} sx={{ display: { md: "none", sm: "flex" },justifyContent:"end", cursor: "pointer", position: "relative" }} className={hoverbutton ? Styles.hoverbuttonactive : Styles.hoverbutton}>
                                     <Box className={mobileOpen ? Styles.activeHamburger : Styles.hamburber} position="absolute"></Box>
                                 </Box> */}
-                                <Box sx={{ display: { xs: "none", sm: 'none', md: 'block', },textAlign:"end",position:"fixed",right:"30px" }}>
-                              
-                                    
-                                    <ul className={Styles.menu}>
-                                        <li><NavLinks to="home" spy={true} smooth={true} offset={0} duration={500} className={Styles.navlink}  >HOME</NavLinks>
+                                    <Box sx={{ display: { xs: "none", sm: 'none', md: 'block', }, textAlign: "end", position: "fixed", right: "30px" }}>
+
+
+                                        <ul className={Styles.menu}>
+                                            <li><NavLinks to="home" spy={true} smooth={true} offset={0} duration={500} className={Styles.navlink}  >HOME</NavLinks>
                                             </li>
                                             <li className={Styles.separtator}>/</li>
-                                        <li><NavLinks to="about" spy={true} smooth={true} offset={0} duration={500} className={Styles.navlink}  >ABOUT</NavLinks>
-                                        </li>
-                                        <li  className={Styles.separtator}>/</li>
-                                        <li><NavLinks to="skills" spy={true} smooth={true} offset={0} duration={500} className={Styles.navlink}  >SKILLS</NavLinks>
-                                        </li> 
-                                        <li  className={Styles.separtator}>/</li>
-                                        <li><NavLinks to="projects" spy={true} smooth={true} offset={0} duration={500} className={Styles.navlink}  >PROJECTS</NavLinks>
-                                        </li>
-                                        <li  className={Styles.separtator}>/</li>
-                                        <li><NavLinks to="contact" spy={true} smooth={true} offset={0} duration={500} className={Styles.navlink}  >CONTACT</NavLinks>
+                                            <li><NavLinks to="about" spy={true} smooth={true} offset={0} duration={500} className={Styles.navlink}  >ABOUT</NavLinks>
                                             </li>
-                                            <li  className={Styles.separtator}>/</li>
-                                            <li><a href="https://drive.google.com/file/d/1YcF_MMWhJy-rOUUy7WnpB0JvTQxTOz83/view?usp=sharing"  target="_blank" className={Styles.nava} >CV</a>
+                                            <li className={Styles.separtator}>/</li>
+                                            <li><NavLinks to="skills" spy={true} smooth={true} offset={0} duration={500} className={Styles.navlink}  >SKILLS</NavLinks>
+                                            </li>
+                                            <li className={Styles.separtator}>/</li>
+                                            <li><NavLinks to="projects" spy={true} smooth={true} offset={0} duration={500} className={Styles.navlink}  >PROJECTS</NavLinks>
+                                            </li>
+                                            <li className={Styles.separtator}>/</li>
+                                            <li><NavLinks to="contact" spy={true} smooth={true} offset={0} duration={500} className={Styles.navlink}  >CONTACT</NavLinks>
+                                            </li>
+                                            <li className={Styles.separtator}>/</li>
+                                            <li><a href="https://drive.google.com/file/d/1PHtQK3ixQ9srlKdJZBItB9FT8L8U-1fv/view" target="_blank" className={Styles.nava} >CV</a>
                                             </li>
 
-                                        
-                                    </ul>
-                                    {/* <List sx={{ display: "flex" }}>
+
+                                        </ul>
+                                        {/* <List sx={{ display: "flex" }}>
                                     <ListItem>
                                             <NavLinks to="about" spy={true} smooth={true} offset={0} duration={500} className={Styles.navlink}  >
 
@@ -205,17 +205,17 @@ function Nav(props) {
 
                                      
                                     </List> */}
-                                       {/* <IconButton sx={{ ml: 1 }} onClick={colorMode.toggleColorMode} color="inherit">
+                                        {/* <IconButton sx={{ ml: 1 }} onClick={colorMode.toggleColorMode} color="inherit">
                                 {theme.palette.mode === 'dark' ? <LightModeIcon sx={{ color: "secondary.main" }} /> : <NightlightRoundIcon sx={{ color: "white" }} />}
                             </IconButton> */}
+                                    </Box>
                                 </Box>
-                            </Box>
-                        </Toolbar>
-                        <Mobilenav />
+                            </Toolbar>
+                            <Mobilenav />
 
-                      
-                    </Container>
-                </AppBar>
+
+                        </Container>
+                    </AppBar>
                 </HideOnScroll>
 
             </Box>
