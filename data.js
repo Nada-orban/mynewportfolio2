@@ -1,6 +1,19 @@
 export const projectsdata = [
     {
 
+        "id": 10,
+        "title": "Luxury Dental Care",
+        "body": "A bilingual (English and Arabic) website for a dental clinic, with online appointment booking, doctor and service pages, and a staff dashboard. Built with Next.js on the front end and a Django REST API on the back end.",
+        "image": "../assets/projects/Luxury Dental.png",
+        "github": "https://github.com/Nada-orban/dentist",
+        "html1": "true",
+        "css1": "true",
+        "js1": "true",
+        "react1": "true",
+        "next1": "true",
+        "bootstrap1": "true",
+        "tailwind1": "true",
+
         "id2": 1,
         "title2": "Podcast Website",
         "body2": "Crafted a responsive, user-centric podcast website, ensuring seamless navigation and playback. Optimized performance for swift loading and integrated interactive features for enhanced engagement. Continuously evolving, with plans for user profiles, accessibility improvements, analytics integration, and expanded features ",

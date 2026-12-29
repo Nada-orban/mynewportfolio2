@@ -1,0 +1,202 @@
+[
+  {
+    "model": "api.project",
+    "pk": 10,
+    "fields": {
+      "title": "Luxury Dental Care",
+      "body": "A bilingual (English and Arabic) website for a dental clinic, with online appointment booking, doctor and service pages, and a staff dashboard. Built with Next.js on the front end and a Django REST API on the back end.",
+      "image": "../assets/projects/Luxury Dental.png",
+      "github": "https://github.com/Nada-orban/dentist",
+      "live_url": "",
+      "tech": [
+        "html",
+        "css",
+        "js",
+        "react",
+        "next",
+        "bootstrap",
+        "tailwind"
+      ],
+      "row": 1,
+      "column": 1
+    }
+  },
+  {
+    "model": "api.project",
+    "pk": 1,
+    "fields": {
+      "title": "Podcast Website",
+      "body": "Crafted a responsive, user-centric podcast website, ensuring seamless navigation and playback. Optimized performance for swift loading and integrated interactive features for enhanced engagement. Continuously evolving, with plans for user profiles, accessibility improvements, analytics integration, and expanded features",
+      "image": "../assets/projects/Podcast.png",
+      "github": "https://github.com/Nada-orban/newpodcast2",
+      "live_url": "https://newpodcast2.vercel.app/",
+      "tech": [
+        "html",
+        "css",
+        "js",
+        "next",
+        "tailwind",
+        "redux"
+      ],
+      "row": 1,
+      "column": 2
+    }
+  },
+  {
+    "model": "api.project",
+    "pk": 2,
+    "fields": {
+      "title": "Graduate Student Portfolio",
+      "body": "I designed and developed a professional portfolio website for a client. The website showcases the client's skills, experience, and projects in an engaging and visually appealing manner. The design is clean, modern, and user-friendly, with a focus on highlighting the client's expertise as a front-end developer.",
+      "image": "../assets/projects/Ahmed-Website.png",
+      "github": "https://github.com/Nada-orban/ahmednewportfolio",
+      "live_url": "https://www.ahmedadelattia.com/",
+      "tech": [
+        "html",
+        "css",
+        "js",
+        "next",
+        "MUI"
+      ],
+      "row": 2,
+      "column": 1
+    }
+  },
+  {
+    "model": "api.project",
+    "pk": 3,
+    "fields": {
+      "title": "Machine Learning Engineering Portfolio",
+      "body": "The design of the website is clean, modern, and visually appealing, with a focus on highlighting Ahmed's data-driven approach and passion for machine learning. The website features interactive elements, including links to Ahmed's personal projects and GitHub repository, allowing visitors to explore his work in more detail.",
+      "image": "../assets/projects/Fahkry's Website.png",
+      "github": "https://github.com/Nada-orban/fakhry4",
+      "live_url": "https://ahmed-fakhry.vercel.app/",
+      "tech": [
+        "html",
+        "css",
+        "js",
+        "next",
+        "MUI"
+      ],
+      "row": 2,
+      "column": 2
+    }
+  },
+  {
+    "model": "api.project",
+    "pk": 4,
+    "fields": {
+      "title": "Dashboard",
+      "body": "This dashboard web , the all-in-one platform for managing and monitoring your website! My website is designed to make it easy for you to access important information and statistics about your website in one central location.",
+      "image": "../assets/projects/Dashboard.png",
+      "github": "https://github.com/Nada-orban/newdashboard2",
+      "live_url": "https://newdashboard-nadasamir.vercel.app/",
+      "tech": [
+        "html",
+        "css",
+        "js",
+        "next",
+        "MUI"
+      ],
+      "row": 3,
+      "column": 1
+    }
+  },
+  {
+    "model": "api.project",
+    "pk": 5,
+    "fields": {
+      "title": "Bus Ticketing",
+      "body": "Welcome to my bus web , the convenient and hassle-free way to book bus tickets online! Our website is designed to make the ticket booking process quick and easy, allowing you to plan your trip and secure your seat with just a few clicks.",
+      "image": "../assets/projects/Bus Website.png",
+      "github": "https://github.com/Nada-orban/bus-website",
+      "live_url": "https://busweb.vercel.app/",
+      "tech": [
+        "html",
+        "css",
+        "js",
+        "react",
+        "bootstrap"
+      ],
+      "row": 3,
+      "column": 2
+    }
+  },
+  {
+    "model": "api.project",
+    "pk": 6,
+    "fields": {
+      "title": "Store",
+      "body": "Ecommerce web, the ultimate online shopping destination for fashion-forward individuals!With our user-friendly interface, you can easily search for clothes based on your preferred style, size, color, and price range. We offer a wide variety of clothing options, including tops, bottoms, dresses, jackets, and accessories, from popular brands and designers.",
+      "image": "../assets/projects/Adidas Clone.png",
+      "github": "https://github.com/Nada-orban/sookastore",
+      "live_url": "https://sookastore.vercel.app/",
+      "tech": [
+        "html",
+        "css",
+        "js",
+        "react",
+        "bootstrap",
+        "redux"
+      ],
+      "row": 4,
+      "column": 1
+    }
+  },
+  {
+    "model": "api.project",
+    "pk": 7,
+    "fields": {
+      "title": "Comfy House",
+      "body": "This store website for furniture provides a seamless and enjoyable shopping experience for users, while effectively showcasing the available furniture products and facilitating online purchases.",
+      "image": "../assets/projects/Comfy House.png",
+      "github": "https://github.com/Nada-orban/shop-online",
+      "live_url": "https://onlineshop-nadasamir.netlify.app/",
+      "tech": [
+        "html",
+        "css",
+        "js",
+        "bootstrap"
+      ],
+      "row": 4,
+      "column": 2
+    }
+  },
+  {
+    "model": "api.project",
+    "pk": 8,
+    "fields": {
+      "title": "Fast Food",
+      "body": "This website is designed to make the ordering process quick and easy, allowing you to satisfy your cravings without leaving the comfort of your home or office,showcasing the menu items in an enticing manner while streamlining the online ordering and payment process.",
+      "image": "../assets/projects/Food Circle.png",
+      "github": "https://github.com/Nada-orban/food-web",
+      "live_url": "https://food-web-nadasamir.netlify.app/",
+      "tech": [
+        "html",
+        "css",
+        "js",
+        "bootstrap"
+      ],
+      "row": 5,
+      "column": 1
+    }
+  },
+  {
+    "model": "api.project",
+    "pk": 9,
+    "fields": {
+      "title": "Restaurant",
+      "body": "This restaurant website is designed to give you a glimpse into our world of mouth-watering dishes and exceptional service, allowing you to explore the menu, make reservations, and learn more about the restaurant's offerings and atmosphere.",
+      "image": "../assets/projects/Resto.png",
+      "github": "https://github.com/Nada-orban/resto",
+      "live_url": "https://restaurant-nadasamir.netlify.app/",
+      "tech": [
+        "html",
+        "css",
+        "js"
+      ],
+      "row": 5,
+      "column": 2
+    }
+  }
+]

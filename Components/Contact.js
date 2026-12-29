@@ -22,10 +22,39 @@ import PhoneIphoneIcon from '@mui/icons-material/PhoneIphone';
 import EastIcon from '@mui/icons-material/East';
 
 
+const API_URL = process.env.NEXT_PUBLIC_API_URL
+
 function Contact() {
     const colorMode = React.useContext(ColorModeContext);
     const theme = useTheme();
-    const [state, handleSubmit] = useForm("moqoargq");
+    const [state, sendToFormspree] = useForm("moqoargq");
+    const [status, setStatus] = React.useState('');
+
+    // With an API configured, messages go to Django; otherwise to Formspree.
+    const sendToApi = async (event) => {
+        event.preventDefault();
+        const form = event.target;
+        setStatus('Sending...');
+        try {
+            const res = await fetch(`${API_URL}/api/contact/`, {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify(Object.fromEntries(new FormData(form))),
+            });
+            if (res.ok) {
+                form.reset();
+                setStatus('Thanks, your message was sent.');
+            } else if (res.status === 429) {
+                setStatus('Too many messages. Please try again in a minute.');
+            } else {
+                setStatus('Please fill in your name, a valid email and a message.');
+            }
+        } catch {
+            setStatus('Could not send. Please try again later.');
+        }
+    };
+    const handleSubmit = API_URL ? sendToApi : sendToFormspree;
+    const notice = status || (state.succeeded ? 'Thanks, your message was sent.' : '');
     return (
         <>
             <Box className={
@@ -278,6 +307,7 @@ function Contact() {
                             }>
                                 <Typography>Send</Typography>
                             </button>
+                            {notice && <Typography role="status" mt="15px" color="#453E78">{notice}</Typography>}
                             {/* <Paper elevation={4}
                                 sx={
                                     {

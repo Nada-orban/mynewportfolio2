@@ -17,11 +17,11 @@ import {
 import React from 'react'
 import styles from '../src/styles/Home.module.css'
 import Image from 'next/image'
-import {ColorModeContext} from '../public/theme'
-import {styled, useTheme, alpha} from '@mui/material/styles'
-import {Link} from 'react-scroll'
-import {FiFacebook, FiLinkedin, FiGithub} from 'react-icons/fi'
-import {SiUpwork, SiGooglescholar, SiFreelancer} from 'react-icons/si'
+import { ColorModeContext } from '../public/theme'
+import { styled, useTheme, alpha } from '@mui/material/styles'
+import { Link } from 'react-scroll'
+import { FiFacebook, FiLinkedin, FiGithub } from 'react-icons/fi'
+import { SiUpwork, SiGooglescholar, SiFreelancer } from 'react-icons/si'
 import EmailIcon from '@mui/icons-material/Email';
 import Verticalnavbar from './Verticalnavbar'
 
@@ -41,7 +41,7 @@ function Landing() {
             }
             className={
                 styles.landingbackground
-        }>
+            }>
             <Container>
                 <Box gap="15px" margin="auto" justifyContent="center" textAlign="center"
                     sx={
@@ -51,16 +51,16 @@ function Landing() {
                                 md: "flex"
                             }
                         }
-                }>
+                    }>
 
 
                     <Box width="110px" height="160px"
                         className={
                             styles.w
-                    }>
+                        }>
                         <Box className={
-                                styles.l
-                            }
+                            styles.l
+                        }
                             width="61px"
                             height="160px">
                             <Box className={
@@ -76,8 +76,8 @@ function Landing() {
                             </Box>
                         </Box>
                         <Box className={
-                                styles.l
-                            }
+                            styles.l
+                        }
                             width="27px"
                             height="160px">
                             <Box className={
@@ -93,8 +93,8 @@ function Landing() {
                             </Box>
                         </Box>
                         <Box className={
-                                styles.l
-                            }
+                            styles.l
+                        }
                             width="22px"
                             height="160px">
                             <Box className={
@@ -114,11 +114,11 @@ function Landing() {
                     <Box width="112px" height="160px"
                         className={
                             styles.w
-                    }>
+                        }>
 
                         <Box className={
-                                styles.l
-                            }
+                            styles.l
+                        }
                             width="27px"
                             height="160px">
                             <Box className={
@@ -134,8 +134,8 @@ function Landing() {
                             </Box>
                         </Box>
                         <Box className={
-                                styles.l
-                            }
+                            styles.l
+                        }
                             width="85px"
                             height="160px">
                             <Box className={
@@ -155,10 +155,10 @@ function Landing() {
                     <Box width="256px" height="160px"
                         className={
                             styles.w
-                    }>
+                        }>
                         <Box className={
-                                styles.l
-                            }
+                            styles.l
+                        }
                             width="63px"
                             height="160px">
                             <Box className={
@@ -175,8 +175,8 @@ function Landing() {
                         </Box>
 
                         <Box className={
-                                styles.l
-                            }
+                            styles.l
+                        }
                             width="66px"
                             height="160px">
                             <Box className={
@@ -193,8 +193,8 @@ function Landing() {
                         </Box>
 
                         <Box className={
-                                styles.l
-                            }
+                            styles.l
+                        }
                             width="61px"
                             height="160px">
                             <Box className={
@@ -210,8 +210,8 @@ function Landing() {
                             </Box>
                         </Box>
                         <Box className={
-                                styles.l
-                            }
+                            styles.l
+                        }
                             width="66px"
                             height="160px">
                             <Box className={
@@ -242,10 +242,10 @@ function Landing() {
 
                             className={
                                 styles.w
-                        }>
+                            }>
                             <Box className={
-                                    styles.l
-                                }
+                                styles.l
+                            }
                                 width="62px"
                                 height="160px">
                                 <Box className={
@@ -262,8 +262,8 @@ function Landing() {
                             </Box>
 
                             <Box className={
-                                    styles.l
-                                }
+                                styles.l
+                            }
                                 width="66px"
                                 height="160px">
                                 <Box className={
@@ -279,8 +279,8 @@ function Landing() {
                                 </Box>
                             </Box>
                             <Box className={
-                                    styles.l
-                                }
+                                styles.l
+                            }
                                 width="85px"
                                 height="160px">
                                 <Box className={
@@ -296,8 +296,8 @@ function Landing() {
                                 </Box>
                             </Box>
                             <Box className={
-                                    styles.l
-                                }
+                                styles.l
+                            }
                                 width="27px"
                                 height="160px">
                                 <Box className={
@@ -313,8 +313,8 @@ function Landing() {
                                 </Box>
                             </Box>
                             <Box className={
-                                    styles.l
-                                }
+                                styles.l
+                            }
                                 width="64px"
                                 height="160px">
                                 <Box className={
@@ -448,7 +448,14 @@ function Landing() {
                             }
                         }
                         data-aos="fade-up"
-                        data-aos-delay="10">I'M A FRONT END DEVELOPER</Typography>
+                        data-aos-delay="10"
+                    >
+                        {/* I'M A FRONT END DEVELOPER
+                             */}
+
+                        I'M A FULL STACK DEVELOPER
+                    </Typography>
+
                     <Box display="flex"
                         sx={
                             {
@@ -466,73 +473,73 @@ function Landing() {
                         data-aos-delay="50">
                         <a href="mailto:nadasamireldesoky@gmail.com" target="_blank">
                             <Avatar sx={
-                                    {
-                                        width: "30px",
-                                        height: "30px",
-                                        backgroundImage: "linear-gradient(to left top, #ddabea, #d19de7, #c390e4, #b484e1, #a378df)",
-                                        // backgroundColor: "neutral.purple",
-                                        color: "white"
-                                    }
+                                {
+                                    width: "30px",
+                                    height: "30px",
+                                    backgroundImage: "linear-gradient(to left top, #ddabea, #d19de7, #c390e4, #b484e1, #a378df)",
+                                    // backgroundColor: "neutral.purple",
+                                    color: "white"
                                 }
+                            }
                                 className={
                                     styles.nadaavatar
-                            }><EmailIcon/></Avatar>
+                                }><EmailIcon /></Avatar>
                         </a>
                         <a href="https://www.linkedin.com/in/nada-samir-441a58130/" target="_blank">
                             <Avatar sx={
-                                    {
-                                        width: "30px",
-                                        height: "30px",
-                                        backgroundImage: "linear-gradient(to left top, #ddabea, #d19de7, #c390e4, #b484e1, #a378df)",
-                                        // backgroundColor: "neutral.purple",
-                                        color: "white"
-                                    }
+                                {
+                                    width: "30px",
+                                    height: "30px",
+                                    backgroundImage: "linear-gradient(to left top, #ddabea, #d19de7, #c390e4, #b484e1, #a378df)",
+                                    // backgroundColor: "neutral.purple",
+                                    color: "white"
                                 }
+                            }
                                 className={
                                     styles.nadaavatar
-                            }><FiLinkedin/></Avatar>
+                                }><FiLinkedin /></Avatar>
                         </a>
                         <a href="https://github.com/Nada-orban" target="_blank">
                             <Avatar sx={
-                                    {
-                                        width: "30px",
-                                        height: "30px",
-                                        backgroundImage: "linear-gradient(to left top, #ddabea, #d19de7, #c390e4, #b484e1, #a378df)",
-                                        // backgroundColor: "neutral.purple",
-                                        color: "white"
-                                    }
+                                {
+                                    width: "30px",
+                                    height: "30px",
+                                    backgroundImage: "linear-gradient(to left top, #ddabea, #d19de7, #c390e4, #b484e1, #a378df)",
+                                    // backgroundColor: "neutral.purple",
+                                    color: "white"
                                 }
+                            }
                                 className={
                                     styles.nadaavatar
-                            }><FiGithub/></Avatar>
+                                }><FiGithub /></Avatar>
                         </a>
                         <a href="https://www.upwork.com/freelancers/~0158c861bae4be2e7b" target="_blank">
                             <Avatar sx={
-                                    {
-                                        width: "30px",
-                                        height: "30px",
-                                        backgroundImage: "linear-gradient(to left top, #ddabea, #d19de7, #c390e4, #b484e1, #a378df)",
-                                        // backgroundColor: "neutral.purple",
-                                        color: "white"
-                                    }
+                                {
+                                    width: "30px",
+                                    height: "30px",
+                                    backgroundImage: "linear-gradient(to left top, #ddabea, #d19de7, #c390e4, #b484e1, #a378df)",
+                                    // backgroundColor: "neutral.purple",
+                                    color: "white"
                                 }
+                            }
                                 className={
                                     styles.nadaavatar
-                            }><SiUpwork/></Avatar>
+                                }><SiUpwork /></Avatar>
                         </a>
                         <a href="https://www.freelancer.com/u/nadaSamir2020" target="_blank">
                             <Avatar sx={
-                                    {
-                                        width: "30px",
-                                        height: "30px",
-                                        backgroundImage: "linear-gradient(to left top, #ddabea, #d19de7, #c390e4, #b484e1, #a378df)",
-                                        // backgroundColor: "neutral.purple",
-                                        color: "white"
-                                    }
+                                {
+                                    width: "30px",
+                                    height: "30px",
+                                    backgroundImage: "linear-gradient(to left top, #ddabea, #d19de7, #c390e4, #b484e1, #a378df)",
+                                    // backgroundColor: "neutral.purple",
+                                    color: "white"
                                 }
+                            }
                                 className={
                                     styles.nadaavatar
-                            }><SiFreelancer/></Avatar>
+                                }><SiFreelancer /></Avatar>
                         </a>
                     </Box>
                 </Box>
@@ -544,7 +551,7 @@ function Landing() {
                                 sm: "visible"
                             }
                         }
-                }>
+                    }>
                     <Link to="about"
                         spy={true}
                         smooth={true}
@@ -582,7 +589,7 @@ function Landing() {
 
                 </Box>
 
-                <Verticalnavbar/>
+                <Verticalnavbar />
 
 
             </Container>

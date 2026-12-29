@@ -17,10 +17,10 @@ import {
 import React from 'react'
 import styles from '../src/styles/Home.module.css'
 import Image from 'next/image'
-import {ColorModeContext} from '../public/theme'
-import {styled, useTheme, alpha} from '@mui/material/styles';
-import {Toys} from '@mui/icons-material'
-import {Link} from 'react-scroll'
+import { ColorModeContext } from '../public/theme'
+import { styled, useTheme, alpha } from '@mui/material/styles';
+import { Toys } from '@mui/icons-material'
+import { Link } from 'react-scroll'
 import profilephoto from '../public/assets/about/353087579_795325908762859_926682285706518817_n.jpg'
 
 
@@ -40,7 +40,7 @@ function About() {
         <Box id="about" py="50px"
             className={
                 styles.aboutbackground
-        }>
+            }>
             <Container>
                 <Box display="flex" gap="20px">
                     <div className={
@@ -48,28 +48,28 @@ function About() {
                     }>
                         <h1>
                             <span class={
-                                    styles.a
-                                }
+                                styles.a
+                            }
                                 data-aos="zoom-in"
                                 data-aos-delay="50">A</span>
                             <span class={
-                                    styles.a
-                                }
+                                styles.a
+                            }
                                 data-aos="zoom-in"
                                 data-aos-delay="100">b</span>
                             <span class={
-                                    styles.a
-                                }
+                                styles.a
+                            }
                                 data-aos="zoom-in"
                                 data-aos-delay="200">o</span>
                             <span class={
-                                    styles.a
-                                }
+                                styles.a
+                            }
                                 data-aos="zoom-in"
                                 data-aos-delay="300">u</span>
                             <span class={
-                                    styles.a
-                                }
+                                styles.a
+                            }
                                 data-aos="zoom-in"
                                 data-aos-delay="400">t</span>
 
@@ -92,12 +92,12 @@ function About() {
                                         sm: "block"
                                     }
                                 }
-                        }>
+                            }>
                             <Image src={profilephoto}
                                 width={350}
                                 className={
                                     styles.photoabout
-                                }/>
+                                } />
                         </Box>
                         <Box borderRadius="10px"
                             sx={
@@ -107,12 +107,12 @@ function About() {
                                         sm: "none"
                                     }
                                 }
-                        }>
+                            }>
                             <Image src={profilephoto}
                                 width={300}
                                 className={
                                     styles.photoabout
-                                }/>
+                                } />
                         </Box>
                     </Grid>
                     <Grid item
@@ -128,9 +128,11 @@ function About() {
                                         md: "start"
                                     }
                                 }
-                        }>
-                            <Typography variant='h6'>I have experience in developing responsive, user-friendly web applications using HTML, CSS, and JavaScript. I specialize in working with React, Next.js, Bootstrap, and Material UI to create beautiful and intuitive interfaces.</Typography>
-                            <Typography variant="h6">I have a strong eye for design and enjoy collaborating with designers to cre- ate visually stunning interfaces that enhance the user experience. I stay up- to-date with the latest technologies and trends in front-end development and am always looking for ways to improve my skills</Typography>
+                            }>
+                            {/* <Typography variant='h6'>I have experience in developing responsive, user-friendly web applications using HTML, CSS, and JavaScript. I specialize in working with React, Next.js, Bootstrap, and Material UI to create beautiful and intuitive interfaces.</Typography>
+                            <Typography variant="h6">I have a strong eye for design and enjoy collaborating with designers to cre- ate visually stunning interfaces that enhance the user experience. I stay up- to-date with the latest technologies and trends in front-end development and am always looking for ways to improve my skills</Typography> */}
+                            <Typography variant="h6">I’m a full-stack developer with experience building responsive, user-friendly web applications. Depending on the project, I use HTML, CSS, JavaScript, and frameworks like React or Next.js to craft intuitive and modern interfaces. For styling, I’ve worked with tools like Tailwind CSS, Material UI, and Bootstrap.</Typography><br />
+                            <Typography variant="h6">On the backend, I’ve built applications using Python with Django, and I use MySQL for data management. I enjoy collaborating across teams — from working with designers to improve UI/UX, to implementing scalable backend systems. I stay current with industry trends and continuously refine my skills to deliver better digital experiences.</Typography>
                         </Box>
 
                         <NavLinks to="contact"
@@ -147,7 +149,7 @@ function About() {
                                         md: "start"
                                     }
                                 }
-                        }>
+                            }>
                             {/* <Paper elevation={4}
                                 sx={
                                     {borderRadius: "10px"}

@@ -30,6 +30,9 @@ import DraftsIcon from '@mui/icons-material/Drafts';
 import {HiOutlineMailOpen} from 'react-icons/hi';
 import {FiExternalLink} from 'react-icons/fi';
 import {projectsdata} from '../data'
+import AOS from 'aos'
+
+const API_URL = process.env.NEXT_PUBLIC_API_URL
 
 
 function skillshowhtml(skilllogo) {
@@ -154,6 +157,16 @@ function skillshowredux(skilllogo) {
 function Projects() {
         const colorMode = React.useContext(ColorModeContext);
         const theme = useTheme();
+        // data.js is shown until the API answers, and stays if there is no API.
+        const [projects, setProjects] = React.useState(projectsdata);
+        React.useEffect(() => {
+            if (!API_URL) return;
+            fetch(`${API_URL}/api/projects/`)
+                .then(res => res.ok ? res.json() : Promise.reject(res.status))
+                .then(rows => { if (rows.length) setProjects(rows); })
+                .catch(err => console.warn('Projects API unavailable', err));
+        }, []);
+        React.useEffect(() => { AOS.refreshHard(); }, [projects]);
         return (<Box id="projects" py="50px"
             className={
                 styles.projectbackground
@@ -222,7 +235,7 @@ function Projects() {
                 </Box>
                 <Box my="70px">
                     {
-                    projectsdata.map(project => {
+                    projects.map(project => {
                                 return (<> {
                                     project.id && (< Grid container spacing =
                                             { 7
@@ -343,7 +356,7 @@ function Projects() {
                                             sx={
                                                 {borderRadius: "10px"}
                                         }> */}
-                                                <a href={
+                                                {project.code && <a href={
                                                         project.code
                                                     }
                                                     target="_blank">
@@ -354,7 +367,7 @@ function Projects() {
                                                             styles.iconlink
                                                         }/>
                                                     </button>
-                                                </a>
+                                                </a>}
 
                                                 {/* </Paper> */}
                                                 <a href={
@@ -572,7 +585,7 @@ function Projects() {
                                                 sx={
                                                     {borderRadius: "10px"}
                                             }> */}
-                                                <a href={
+                                                {project.code2 && <a href={
                                                         project.code2
                                                     }
                                                     target="_blank">
@@ -583,7 +596,7 @@ function Projects() {
                                                             styles.iconlink
                                                         }/>
                                                     </button>
-                                                </a>
+                                                </a>}
                                                 {/* </Paper> */}
                                                 <a href={
                                                     project.github2
