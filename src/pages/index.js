@@ -51,10 +51,10 @@ export default function Home({photo}) {
     return (
         <>
             <Head>
-                <title>Nada Samir Orban</title>
-                <meta name="description" content="Nada Samir Portfolio"/>
+                <title>Nada Orban</title>
+                <meta name="description" content="Nada Orban Portfolio"/>
                 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-                <meta property="og:title" content="Nada Samir "/>
+                <meta property="og:title" content="Nada Orban"/>
                 <meta property="og:image" content="/n.jpg"/>
                 <link rel="icon" href="/n.jpg"/>
                 <link rel="icon" href="%PUBLIC_URL%/logonada.png"/>
